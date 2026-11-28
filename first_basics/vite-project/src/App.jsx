@@ -4,8 +4,8 @@
 // import Navbar from "./components/Narbar"
 import Home from "./pages/Home"
 import { Routes, Route } from "react-router-dom";
-import Staredplace from "./pages/Staredplace";
-
+// import Staredplace from "./pages/Staredplace";
+import Login from "./pages/Login";
 
 function App() {
 
@@ -20,7 +20,7 @@ function App() {
     <Routes>
       <Route path="/" index element={<Home/>} />
 
-      <Route path= "/Staredplace" element ={<Staredplace/>}/>
+      <Route path= "/Login" element ={<Login/>}/>
 
     </Routes>
    

@@ -1,6 +1,6 @@
 
 import Navbar from '../components/Narbar'
-import Footer from '../components/Footer'
+import Footer from '../components/Footer';
 import { useNavigate } from "react-router-dom";
 
 const Home = () => {
@@ -13,7 +13,7 @@ const Home = () => {
       <h1>Welcome to React</h1>
       <p>Build something amazing with ReactJS!</p>
 
-      <button className="home-btn" onClick={()=> navigate ("/Staredplace")}>Get Started</button>
+      <button className="home-btn" onClick={()=> navigate ("/Login")}>Get Started</button>
     </div>
     <Footer/>
  </div>
