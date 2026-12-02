@@ -2,6 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
+    
     <footer className='footer'>
         <h2>leftside..!</h2>
 
@@ -16,6 +17,7 @@ const Footer = () => {
             <li> PH 8760129697</li>
         </ul>
      </footer>
+    
   )
 }
 
